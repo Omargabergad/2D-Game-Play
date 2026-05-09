@@ -1,0 +1,2481 @@
+fileFormatVersion: 2
+guid: c66c3304b3e0262448e27386f64c08ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1831101302215832123
+    second: batman_0
+  - first:
+      213: 7364041435091720085
+    second: batman_1
+  - first:
+      213: -6983957729637314103
+    second: batman_2
+  - first:
+      213: 8289652312572396031
+    second: batman_3
+  - first:
+      213: -8574727021170309283
+    second: batman_4
+  - first:
+      213: -4648302655548429473
+    second: batman_5
+  - first:
+      213: 7104282301274366158
+    second: batman_6
+  - first:
+      213: 6046803327249148421
+    second: batman_7
+  - first:
+      213: 6908373214042236436
+    second: batman_8
+  - first:
+      213: -8031351594945357007
+    second: batman_9
+  - first:
+      213: -5073800819318837877
+    second: batman_10
+  - first:
+      213: 1022177582992745858
+    second: batman_11
+  - first:
+      213: -4304392548185272476
+    second: batman_12
+  - first:
+      213: -2498302679442449815
+    second: batman_13
+  - first:
+      213: 2017279339827217929
+    second: batman_14
+  - first:
+      213: -6327210406568945908
+    second: batman_15
+  - first:
+      213: 2173344043207325354
+    second: batman_16
+  - first:
+      213: 2339371774966962105
+    second: batman_17
+  - first:
+      213: 2182529261866400478
+    second: batman_18
+  - first:
+      213: -566263817714613018
+    second: batman_19
+  - first:
+      213: -6488799303729255208
+    second: batman_20
+  - first:
+      213: 5361115140199586187
+    second: batman_21
+  - first:
+      213: -3155437522986849786
+    second: batman_22
+  - first:
+      213: -7409575865839900256
+    second: batman_23
+  - first:
+      213: -5693037114255888681
+    second: batman_24
+  - first:
+      213: 7035429305571807237
+    second: batman_25
+  - first:
+      213: -3675440720598953904
+    second: batman_26
+  - first:
+      213: -1314398356429725798
+    second: batman_27
+  - first:
+      213: 1327483602828190208
+    second: batman_28
+  - first:
+      213: 1406946131139310035
+    second: batman_29
+  - first:
+      213: -3664722630376963436
+    second: batman_30
+  - first:
+      213: -8156605514692518923
+    second: batman_31
+  - first:
+      213: -2742509688772639240
+    second: batman_32
+  - first:
+      213: -1731736696421379267
+    second: batman_33
+  - first:
+      213: 707040520040102501
+    second: batman_34
+  - first:
+      213: 27638825286601680
+    second: batman_35
+  - first:
+      213: -1983162254204008747
+    second: batman_36
+  - first:
+      213: -1169427889878270890
+    second: batman_37
+  - first:
+      213: 7350374381952773604
+    second: batman_38
+  - first:
+      213: 2027648389833345888
+    second: batman_39
+  - first:
+      213: 4992158011628532470
+    second: batman_40
+  - first:
+      213: -2693512753579510395
+    second: batman_41
+  - first:
+      213: -3190893192888812781
+    second: batman_42
+  - first:
+      213: -4427513589752283038
+    second: batman_43
+  - first:
+      213: 4968687407310978341
+    second: batman_44
+  - first:
+      213: -6347871714552895734
+    second: batman_45
+  - first:
+      213: 3271818106662884967
+    second: batman_46
+  - first:
+      213: 8431084839253089682
+    second: batman_47
+  - first:
+      213: 6986234183145922574
+    second: batman_48
+  - first:
+      213: 7349823436622467087
+    second: batman_49
+  - first:
+      213: 8702434350369505950
+    second: batman_50
+  - first:
+      213: -1427643374785898106
+    second: batman_51
+  - first:
+      213: 3074487992088168952
+    second: batman_52
+  - first:
+      213: 4482039536032130178
+    second: batman_53
+  - first:
+      213: 6941679732304722615
+    second: batman_54
+  - first:
+      213: 5057811885839965494
+    second: batman_55
+  - first:
+      213: -2445812985869005083
+    second: batman_56
+  - first:
+      213: 4148543917850637209
+    second: batman_57
+  - first:
+      213: -7350980958221627991
+    second: batman_58
+  - first:
+      213: -2198907407041079347
+    second: batman_59
+  - first:
+      213: -1172157133416332869
+    second: batman_60
+  - first:
+      213: 5700678888945148105
+    second: batman_61
+  - first:
+      213: -7880080017436431457
+    second: batman_62
+  - first:
+      213: 6661881284323340918
+    second: batman_63
+  - first:
+      213: -5464444517660291244
+    second: batman_64
+  - first:
+      213: 7548737072744514968
+    second: batman_65
+  - first:
+      213: -3501538888964836502
+    second: batman_66
+  - first:
+      213: 4622421006972737709
+    second: batman_67
+  - first:
+      213: 3102481347907998211
+    second: batman_68
+  - first:
+      213: -160893144352834303
+    second: batman_69
+  - first:
+      213: 4852183009822585965
+    second: batman_70
+  - first:
+      213: 3409937971108315928
+    second: batman_71
+  - first:
+      213: 5912221383640458969
+    second: batman_72
+  - first:
+      213: -966978248825601563
+    second: batman_73
+  - first:
+      213: 4340451578879613270
+    second: batman_74
+  - first:
+      213: -2772136886737158219
+    second: batman_75
+  - first:
+      213: -4546118260720686748
+    second: batman_76
+  - first:
+      213: 6435308273956702538
+    second: batman_77
+  - first:
+      213: 1491082587118852094
+    second: batman_78
+  - first:
+      213: -299358046763302189
+    second: batman_79
+  - first:
+      213: 4395241715392103234
+    second: batman_80
+  - first:
+      213: -4623613345287714211
+    second: batman_81
+  - first:
+      213: -7845014233866599109
+    second: batman_82
+  - first:
+      213: -5302395331124384038
+    second: batman_83
+  - first:
+      213: -2063749870877400109
+    second: batman_84
+  - first:
+      213: 7291388580795907465
+    second: batman_85
+  - first:
+      213: -8749498001198392050
+    second: batman_86
+  - first:
+      213: 8080479422870909863
+    second: batman_87
+  - first:
+      213: 1015870178437095784
+    second: batman_88
+  - first:
+      213: 5313100095977812420
+    second: batman_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: batman_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 144
+        width: 216
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd8ba5311f9696e0800000000000000
+      internalID: -1831101302215832123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1286
+        width: 107
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59756e93ba4523660800000000000000
+      internalID: 7364041435091720085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_2
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 147
+        width: 130
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1df9e827ff31f90800000000000000
+      internalID: -6983957729637314103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_3
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1286
+        width: 133
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff18f5a9bd2ca0370800000000000000
+      internalID: 8289652312572396031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_4
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 1289
+        width: 135
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5743318433700980800000000000000
+      internalID: -8574727021170309283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_5
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 1288
+        width: 100
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5be78fcc59ed7fb0800000000000000
+      internalID: -4648302655548429473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_6
+      rect:
+        serializedVersion: 2
+        x: 2187
+        y: 0
+        width: 98
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0ad87ec1b779260800000000000000
+      internalID: 7104282301274366158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_7
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1289
+        width: 101
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ae55bb69f8ae350800000000000000
+      internalID: 6046803327249148421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_8
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1276
+        width: 175
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416afc606d87fdf50800000000000000
+      internalID: 6908373214042236436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_10
+      rect:
+        serializedVersion: 2
+        x: 2154
+        y: 1282
+        width: 110
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d2a67790d3699b0800000000000000
+      internalID: -5073800819318837877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_12
+      rect:
+        serializedVersion: 2
+        x: 2436
+        y: 1289
+        width: 96
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f049778c9b344c0800000000000000
+      internalID: -4304392548185272476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_13
+      rect:
+        serializedVersion: 2
+        x: 2716
+        y: 1278
+        width: 99
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a1d6a13fe345dd0800000000000000
+      internalID: -2498302679442449815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_14
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 1288
+        width: 109
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906c22f1fd0defb10800000000000000
+      internalID: 2017279339827217929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_15
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1128
+        width: 116
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c079d4188ab3138a0800000000000000
+      internalID: -6327210406568945908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_16
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1128
+        width: 147
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6751674e4492e10800000000000000
+      internalID: 2173344043207325354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_20
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 1125
+        width: 136
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc6a62996723f5a0800000000000000
+      internalID: -6488799303729255208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_21
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1124
+        width: 134
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89909bc0d1866a40800000000000000
+      internalID: 5361115140199586187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_22
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1126
+        width: 130
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a2e638a42a534d0800000000000000
+      internalID: -3155437522986849786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_23
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 1126
+        width: 140
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a92e44f106eb2990800000000000000
+      internalID: -7409575865839900256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_24
+      rect:
+        serializedVersion: 2
+        x: 2120
+        y: 1128
+        width: 128
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dea9a758e44ef0b0800000000000000
+      internalID: -5693037114255888681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_25
+      rect:
+        serializedVersion: 2
+        x: 2398
+        y: 1126
+        width: 140
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5001bf89dadd2a160800000000000000
+      internalID: 7035429305571807237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_26
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 958
+        width: 142
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05091bf43263efcc0800000000000000
+      internalID: -3675440720598953904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_27
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 968
+        width: 149
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f16a7a8a152cde0800000000000000
+      internalID: -1314398356429725798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_28
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 958
+        width: 127
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002eabfad4b2c6210800000000000000
+      internalID: 1327483602828190208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_29
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 962
+        width: 127
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d13bac4d0a768310800000000000000
+      internalID: 1406946131139310035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_30
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 962
+        width: 222
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492cb082f2a442dc0800000000000000
+      internalID: -3664722630376963436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_31
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 960
+        width: 219
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb92cbff7aedce80800000000000000
+      internalID: -8156605514692518923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_32
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 962
+        width: 156
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5c3afe7f5a0f9d0800000000000000
+      internalID: -2742509688772639240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_33
+      rect:
+        serializedVersion: 2
+        x: 2407
+        y: 954
+        width: 111
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d339b4556a2a7f7e0800000000000000
+      internalID: -1731736696421379267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_34
+      rect:
+        serializedVersion: 2
+        x: 2704
+        y: 955
+        width: 109
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a3cce5b99efc900800000000000000
+      internalID: 707040520040102501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_35
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 793
+        width: 121
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db873b7d51326000800000000000000
+      internalID: 27638825286601680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_37
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 775
+        width: 120
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cfe51b78b55cfe0800000000000000
+      internalID: -1169427889878270890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_38
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 789
+        width: 267
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed2d627e86c10660800000000000000
+      internalID: 7350374381952773604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_40
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 789
+        width: 112
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f23db11345b74540800000000000000
+      internalID: 4992158011628532470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_41
+      rect:
+        serializedVersion: 2
+        x: 2147
+        y: 798
+        width: 87
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585b8e4eb68be9ad0800000000000000
+      internalID: -2693512753579510395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_42
+      rect:
+        serializedVersion: 2
+        x: 2423
+        y: 800
+        width: 89
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b76a11c8ba7b3d0800000000000000
+      internalID: -3190893192888812781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_43
+      rect:
+        serializedVersion: 2
+        x: 2704
+        y: 811
+        width: 106
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260c99c19df4e82c0800000000000000
+      internalID: -4427513589752283038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_44
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 789
+        width: 267
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d3ab82fd254f440800000000000000
+      internalID: 4968687407310978341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_45
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 791
+        width: 172
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07235ede44d7e7a0800000000000000
+      internalID: -6347871714552895734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_47
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 794
+        width: 163
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d9cd2ddfa310570800000000000000
+      internalID: 8431084839253089682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_48
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 642
+        width: 118
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00aa1499f614f060800000000000000
+      internalID: 6986234183145922574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_50
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 642
+        width: 118
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e928ee62fe145c870800000000000000
+      internalID: 8702434350369505950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_51
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 654
+        width: 97
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68952f32aedff2ce0800000000000000
+      internalID: -1427643374785898106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_52
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 641
+        width: 118
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f98e9a1a86caaa20800000000000000
+      internalID: 3074487992088168952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_53
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 644
+        width: 118
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284a37e0637633e30800000000000000
+      internalID: 4482039536032130178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_54
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 639
+        width: 175
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba3d8c10fcc55060800000000000000
+      internalID: 6941679732304722615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_55
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 635
+        width: 124
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d5d3cdc15f03640800000000000000
+      internalID: 5057811885839965494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_56
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 637
+        width: 119
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee8d3e3c0abe0ed0800000000000000
+      internalID: -2445812985869005083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_57
+      rect:
+        serializedVersion: 2
+        x: 2382
+        y: 633
+        width: 158
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993389e96b6929930800000000000000
+      internalID: 4148543917850637209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_58
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 633
+        width: 126
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad0a8204c11cf990800000000000000
+      internalID: -7350980958221627991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_59
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 467
+        width: 100
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc757551d59eb71e0800000000000000
+      internalID: -2198907407041079347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_60
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 458
+        width: 120
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb187c92c49abbfe0800000000000000
+      internalID: -1172157133416332869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_61
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 466
+        width: 123
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0e42afe31ec1f40800000000000000
+      internalID: 5700678888945148105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_63
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 467
+        width: 102
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6727aef5bb1c37c50800000000000000
+      internalID: 6661881284323340918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_64
+      rect:
+        serializedVersion: 2
+        x: 2698
+        y: 472
+        width: 124
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f070eb9a46a24b0800000000000000
+      internalID: -5464444517660291244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_65
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 465
+        width: 130
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89542cb6f5082c860800000000000000
+      internalID: 7548737072744514968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_68
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 465
+        width: 119
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302d458295a3e0b20800000000000000
+      internalID: 3102481347907998211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_69
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 469
+        width: 159
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10dbd04a98464cdf0800000000000000
+      internalID: -160893144352834303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_70
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 470
+        width: 160
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6439ad4dba665340800000000000000
+      internalID: 4852183009822585965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_71
+      rect:
+        serializedVersion: 2
+        x: 2142
+        y: 470
+        width: 161
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8130702a488825f20800000000000000
+      internalID: 3409937971108315928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_72
+      rect:
+        serializedVersion: 2
+        x: 2398
+        y: 305
+        width: 150
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6ab5d260e6c0250800000000000000
+      internalID: 5912221383640458969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_73
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 304
+        width: 156
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1883de76a9492f0800000000000000
+      internalID: -966978248825601563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_74
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 307
+        width: 116
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65917ebd6b16c3c30800000000000000
+      internalID: 4340451578879613270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_75
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 309
+        width: 115
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf364d50346789d0800000000000000
+      internalID: -2772136886737158219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_76
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 310
+        width: 117
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469a3da3781f8e0c0800000000000000
+      internalID: -4546118260720686748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_77
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 310
+        width: 117
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49425987cece4950800000000000000
+      internalID: 6435308273956702538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_78
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 309
+        width: 115
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef75dff76b361b410800000000000000
+      internalID: 1491082587118852094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_79
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 308
+        width: 118
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2c40a417778dbf0800000000000000
+      internalID: -299358046763302189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_80
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 310
+        width: 133
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243cceb9d090ffc30800000000000000
+      internalID: 4395241715392103234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_81
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 126
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ace5fc820a5dfb0800000000000000
+      internalID: -4623613345287714211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_82
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 136
+        width: 101
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b358f747e19e02390800000000000000
+      internalID: -7845014233866599109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_83
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 125
+        width: 121
+        height: 98
+      alignment: 9
+      pivot: {x: 0.5391442, y: 0.58055145}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade24a52a8b1a66b0800000000000000
+      internalID: -5302395331124384038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_84
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 138
+        width: 124
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d328193d661c53e0800000000000000
+      internalID: -2063749870877400109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_85
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 141
+        width: 139
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49566358}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98dfda56847303560800000000000000
+      internalID: 7291388580795907465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_86
+      rect:
+        serializedVersion: 2
+        x: 2159
+        y: 135
+        width: 130
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d549bbce9839680800000000000000
+      internalID: -8749498001198392050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_87
+      rect:
+        serializedVersion: 2
+        x: 2713
+        y: 135
+        width: 104
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3f21f0931a32070800000000000000
+      internalID: 8080479422870909863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_88
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 0
+        width: 131
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861e7a38b88191e00800000000000000
+      internalID: 1015870178437095784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_89
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 0
+        width: 119
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1f9d4236cebb940800000000000000
+      internalID: 5313100095977812420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_90
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1130
+        width: 171
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1370dc2ef1e700742af558caf6c20993
+      internalID: -913444969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_91
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 946
+        width: 226
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 740511e11ad84a440b701a67b2ab30ba
+      internalID: 206563057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_92
+      rect:
+        serializedVersion: 2
+        x: 2678
+        y: 1115
+        width: 174
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeda8958a1d784a4d81060439d6a16aa
+      internalID: 71535944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_93
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 3
+        width: 134
+        height: 112
+      alignment: 9
+      pivot: {x: 0.46465334, y: 0.5000004}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3103560ae7f69534f994aa6049884b15
+      internalID: 900633334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_94
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 0
+        width: 115
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01eafc05af7482c45b467912f815f8c2
+      internalID: 286008740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_95
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 0
+        width: 109
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 805e81764d507b940a78175c9142bf04
+      internalID: 1165370405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_96
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 146
+        width: 99
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbccbb3480594f5419834a3dce0c0b63
+      internalID: 495130509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_97
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 0
+        width: 91
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c1bdc5e9f675f34ebcdcf8eec5b3f8d
+      internalID: -1724120961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_98
+      rect:
+        serializedVersion: 2
+        x: 2445
+        y: 134
+        width: 114
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fafd6a87faaf8043b3d15c152e40c06
+      internalID: -224387716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_99
+      rect:
+        serializedVersion: 2
+        x: 2668
+        y: 0
+        width: 192
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d40a4c6307a20f4aa2e3ba3dfd58202
+      internalID: 1014245757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_100
+      rect:
+        serializedVersion: 2
+        x: 2455
+        y: 0
+        width: 119
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a16dc271eae17b47b4eaf374d105bd1
+      internalID: -912365597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: batman_9
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 300
+        width: 158
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b723bde702fb8e4ba48f6e438c35d37
+      internalID: -8031351594945357007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8f6acc81c0490b04da32ee4cdad3c199
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      batman_0: -1831101302215832123
+      batman_1: 7364041435091720085
+      batman_10: -5073800819318837877
+      batman_100: -912365597
+      batman_11: 1022177582992745858
+      batman_12: -4304392548185272476
+      batman_13: -2498302679442449815
+      batman_14: 2017279339827217929
+      batman_15: -6327210406568945908
+      batman_16: 2173344043207325354
+      batman_17: 2339371774966962105
+      batman_18: 2182529261866400478
+      batman_19: -566263817714613018
+      batman_2: -6983957729637314103
+      batman_20: -6488799303729255208
+      batman_21: 5361115140199586187
+      batman_22: -3155437522986849786
+      batman_23: -7409575865839900256
+      batman_24: -5693037114255888681
+      batman_25: 7035429305571807237
+      batman_26: -3675440720598953904
+      batman_27: -1314398356429725798
+      batman_28: 1327483602828190208
+      batman_29: 1406946131139310035
+      batman_3: 8289652312572396031
+      batman_30: -3664722630376963436
+      batman_31: -8156605514692518923
+      batman_32: -2742509688772639240
+      batman_33: -1731736696421379267
+      batman_34: 707040520040102501
+      batman_35: 27638825286601680
+      batman_36: -1983162254204008747
+      batman_37: -1169427889878270890
+      batman_38: 7350374381952773604
+      batman_39: 2027648389833345888
+      batman_4: -8574727021170309283
+      batman_40: 4992158011628532470
+      batman_41: -2693512753579510395
+      batman_42: -3190893192888812781
+      batman_43: -4427513589752283038
+      batman_44: 4968687407310978341
+      batman_45: -6347871714552895734
+      batman_46: 3271818106662884967
+      batman_47: 8431084839253089682
+      batman_48: 6986234183145922574
+      batman_49: 7349823436622467087
+      batman_5: -4648302655548429473
+      batman_50: 8702434350369505950
+      batman_51: -1427643374785898106
+      batman_52: 3074487992088168952
+      batman_53: 4482039536032130178
+      batman_54: 6941679732304722615
+      batman_55: 5057811885839965494
+      batman_56: -2445812985869005083
+      batman_57: 4148543917850637209
+      batman_58: -7350980958221627991
+      batman_59: -2198907407041079347
+      batman_6: 7104282301274366158
+      batman_60: -1172157133416332869
+      batman_61: 5700678888945148105
+      batman_62: -7880080017436431457
+      batman_63: 6661881284323340918
+      batman_64: -5464444517660291244
+      batman_65: 7548737072744514968
+      batman_66: -3501538888964836502
+      batman_67: 4622421006972737709
+      batman_68: 3102481347907998211
+      batman_69: -160893144352834303
+      batman_7: 6046803327249148421
+      batman_70: 4852183009822585965
+      batman_71: 3409937971108315928
+      batman_72: 5912221383640458969
+      batman_73: -966978248825601563
+      batman_74: 4340451578879613270
+      batman_75: -2772136886737158219
+      batman_76: -4546118260720686748
+      batman_77: 6435308273956702538
+      batman_78: 1491082587118852094
+      batman_79: -299358046763302189
+      batman_8: 6908373214042236436
+      batman_80: 4395241715392103234
+      batman_81: -4623613345287714211
+      batman_82: -7845014233866599109
+      batman_83: -5302395331124384038
+      batman_84: -2063749870877400109
+      batman_85: 7291388580795907465
+      batman_86: -8749498001198392050
+      batman_87: 8080479422870909863
+      batman_88: 1015870178437095784
+      batman_89: 5313100095977812420
+      batman_9: -8031351594945357007
+      batman_90: -913444969
+      batman_91: 206563057
+      batman_92: 71535944
+      batman_93: 900633334
+      batman_94: 286008740
+      batman_95: 1165370405
+      batman_96: 495130509
+      batman_97: -1724120961
+      batman_98: -224387716
+      batman_99: 1014245757
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
